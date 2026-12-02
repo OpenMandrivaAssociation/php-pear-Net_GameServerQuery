@@ -4,7 +4,7 @@
 
 Name:		php-pear-%{upstream_name}
 Version:	0.2.0
-Release:	17
+Release:	18
 Summary:	Interface to query a game server
 License:	PHP License
 Group:		Development/PHP

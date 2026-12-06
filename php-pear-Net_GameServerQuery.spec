@@ -25,7 +25,7 @@ Built in support for over 20 games.
 
 %prep
 %setup -q -c
-%patch0 -p1
+%patch 0 -p1
 mv package.xml %{upstream_name}-%{version}/%{upstream_name}.xml
 
 %install
